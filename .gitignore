@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+backend/.venv/
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Env
+.env
+backend/.env
+
+# Node / dashboard
+node_modules/
+dist/
+.vite/
+
+# Extension build
+extension/dist/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

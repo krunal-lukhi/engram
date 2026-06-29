@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Learning Assistant — Capture",
+  "version": "0.1.0",
+  "description": "Captures what you read (articles, searches, LLM chats) and sends it to your local Learning Assistant backend.",
+  "permissions": ["tabs", "activeTab", "scripting", "storage", "alarms", "webNavigation"],
+  "host_permissions": ["http://localhost:8000/*", "http://127.0.0.1:8000/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "Learning Assistant" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["readers/common.js", "readers/article.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["*://www.google.com/search*"],
+      "js": ["readers/common.js", "readers/search.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "*://chatgpt.com/*",
+        "*://claude.ai/*",
+        "*://gemini.google.com/*",
+        "*://www.perplexity.ai/*"
+      ],
+      "js": ["readers/common.js", "readers/llmchat.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
