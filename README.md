@@ -1,4 +1,4 @@
-# Learning Assistant
+# Engram
 
 A personal system that watches what you read in Chrome (articles, blogs, Google
 searches, LLM chats), turns it into durable knowledge, quizzes you with spaced
@@ -73,11 +73,11 @@ machine.
 Then just open **http://localhost:8000** — that single origin serves the
 dashboard *and* the API (the extension keeps using `localhost:8000` too).
 
-- Logs: `~/Library/Logs/learning-assistant.log`
+- Logs: `~/Library/Logs/engram.log`
 - Stop / start:
   ```bash
-  launchctl unload ~/Library/LaunchAgents/com.learningassistant.backend.plist
-  launchctl load   ~/Library/LaunchAgents/com.learningassistant.backend.plist
+  launchctl unload ~/Library/LaunchAgents/com.engram.backend.plist
+  launchctl load   ~/Library/LaunchAgents/com.engram.backend.plist
   ```
 - After pulling new dashboard changes, rebuild: `cd dashboard && npm run build`
   (the agent serves `dashboard/dist`).

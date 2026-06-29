@@ -1,7 +1,7 @@
 [project]
-name = "learning-assistant-backend"
+name = "engram-backend"
 version = "0.1.0"
-description = "Local backend for the Learning Assistant: durable ingest, knowledge model, spaced-repetition quizzes."
+description = "Local backend for Engram: durable ingest, knowledge model, spaced-repetition quizzes."
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115",

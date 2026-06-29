@@ -577,7 +577,7 @@ wheels = [
 ]
 
 [[package]]
-name = "learning-assistant-backend"
+name = "engram-backend"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

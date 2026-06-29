@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Install the Learning Assistant backend as a macOS launchd agent so it starts
+# Install the Engram backend as a macOS launchd agent so it starts
 # at login and stays running at http://localhost:8000 (serving API + dashboard).
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-LABEL="com.learningassistant.backend"
+LABEL="com.engram.backend"
 PLIST_DST="$HOME/Library/LaunchAgents/$LABEL.plist"
 
 echo "Repo: $REPO_ROOT"
@@ -22,6 +22,6 @@ launchctl load "$PLIST_DST"
 echo
 echo "Installed + started '$LABEL'."
 echo "  Dashboard + API: http://localhost:8000"
-echo "  Logs:            ~/Library/Logs/learning-assistant.log"
+echo "  Logs:            ~/Library/Logs/engram.log"
 echo "  Stop:            launchctl unload $PLIST_DST"
 echo "  Start:           launchctl load   $PLIST_DST"

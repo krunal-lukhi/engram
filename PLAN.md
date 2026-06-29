@@ -1,4 +1,4 @@
-# Learning Assistant — Plan & Spec
+# Engram — Plan & Spec
 
 A personal system that watches what you read in Chrome (articles, blogs, Google searches, LLM chats), turns it into durable knowledge, quizzes you with spaced repetition (dashboard **and** WhatsApp), tracks what you've mastered vs. your weak areas, and goes deeper on topics once you've shown you've learned them.
 

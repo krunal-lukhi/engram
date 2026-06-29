@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# End-to-end smoke test for the Learning Assistant (Phase 0).
+# End-to-end smoke test for Engram (Phase 0).
 # Exercises the real data path (capture -> ingest -> read) and the durability
 # spine (interrupt -> resume). Requires the backend running on :8000.
 #

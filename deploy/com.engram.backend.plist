@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
     <key>Label</key>
-    <string>com.learningassistant.backend</string>
+    <string>com.engram.backend</string>
 
     <!-- __REPO_ROOT__ is replaced by install.sh with your absolute repo path -->
     <key>ProgramArguments</key>
@@ -29,8 +29,8 @@
     </dict>
 
     <key>StandardOutPath</key>
-    <string>__HOME__/Library/Logs/learning-assistant.log</string>
+    <string>__HOME__/Library/Logs/engram.log</string>
     <key>StandardErrorPath</key>
-    <string>__HOME__/Library/Logs/learning-assistant.log</string>
+    <string>__HOME__/Library/Logs/engram.log</string>
 </dict>
 </plist>

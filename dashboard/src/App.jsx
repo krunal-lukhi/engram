@@ -64,9 +64,9 @@ export default function App() {
     <div className="app">
       <aside className="sidebar">
         <div className="brand">
-          <div className="brand-logo">L</div>
+          <div className="brand-logo">E</div>
           <div>
-            <div className="brand-name">Learning Assistant</div>
+            <div className="brand-name">Engram</div>
             <div className="brand-sub">local · private</div>
           </div>
         </div>

@@ -1,4 +1,4 @@
-# Learning Assistant — Backend
+# Engram — Backend
 
 Local FastAPI backend: durable ingest, knowledge model, spaced-repetition quizzes,
 and the LangGraph durability spine. See `../PLAN.md` for the full design.

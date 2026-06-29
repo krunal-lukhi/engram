@@ -91,12 +91,12 @@ def _maybe_enqueue_deepdive(topic_id: int, topic_mastery: Optional[float]) -> No
         return
     try:
         start_deepdive(topic_id)
-        logging.getLogger("learning_assistant").info(
+        logging.getLogger("engram").info(
             "auto-enqueued deep dive for mastered topic %s (mastery=%.2f)",
             topic_id, topic_mastery,
         )
     except Exception as exc:  # noqa: BLE001
-        logging.getLogger("learning_assistant").warning("deep dive enqueue failed: %s", exc)
+        logging.getLogger("engram").warning("deep dive enqueue failed: %s", exc)
 
 
 def _topic_card_ids(s, topic_id: int) -> set[int]:

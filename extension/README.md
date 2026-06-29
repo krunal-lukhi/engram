@@ -1,4 +1,4 @@
-# Learning Assistant — Chrome Extension
+# Engram — Chrome Extension
 
 Captures what you read (articles, Google searches, LLM chats) and ships it to
 your local backend via a **durable outbox** (survives the MV3 service worker

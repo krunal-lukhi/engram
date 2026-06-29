@@ -1,12 +1,12 @@
 {
   "manifest_version": 3,
-  "name": "Learning Assistant — Capture",
+  "name": "Engram — Capture",
   "version": "0.1.0",
-  "description": "Captures what you read (articles, searches, LLM chats) and sends it to your local Learning Assistant backend.",
+  "description": "Captures what you read (articles, searches, LLM chats) and sends it to your local Engram backend.",
   "permissions": ["tabs", "activeTab", "scripting", "storage", "alarms", "webNavigation"],
   "host_permissions": ["http://localhost:8000/*", "http://127.0.0.1:8000/*"],
   "background": { "service_worker": "background.js", "type": "module" },
-  "action": { "default_popup": "popup.html", "default_title": "Learning Assistant" },
+  "action": { "default_popup": "popup.html", "default_title": "Engram" },
   "options_ui": { "page": "options.html", "open_in_tab": true },
   "content_scripts": [
     {

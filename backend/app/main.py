@@ -30,13 +30,13 @@ logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s %(levelname)s %(name)s: %(message)s",
 )
-logger = logging.getLogger("learning_assistant")
+logger = logging.getLogger("engram")
 
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     settings = get_settings()
-    logger.info("Starting Learning Assistant backend v%s", __version__)
+    logger.info("Starting Engram backend v%s", __version__)
     logger.info("LLM provider: %s | data dir: %s", settings.llm_provider, settings.data_dir)
     init_db()
     from app.vectorstore import init_vec_tables
@@ -57,7 +57,7 @@ async def lifespan(_app: FastAPI):
 
 
 app = FastAPI(
-    title="Learning Assistant",
+    title="Engram",
     version=__version__,
     lifespan=lifespan,
 )
@@ -96,7 +96,7 @@ else:
     @app.get("/")
     def root() -> dict:
         return {
-            "name": "Learning Assistant",
+            "name": "Engram",
             "version": __version__,
             "docs": "/docs",
             "note": "dashboard build not found; run `npm run build` in /dashboard",
